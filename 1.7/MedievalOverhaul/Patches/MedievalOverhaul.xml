@@ -97,6 +97,316 @@
       </value>
     </match>
   </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Hampshire"][../PawnKindDef[defName="DankPyon_Hampshire" and race="DankPyon_Hampshire"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="DankPyon_Hampshire"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="DankPyon_Hampshire"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_DankPyon_Hampshire</defName>
+            <label>Hampshire pig</label>
+            <description>The Hampshire pig belongs to the pig feratype family.</description>
+            <race>DankPyon_Hampshire</race>
+            <feratypeFamily>VRE_Suines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageLitters</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Gloucestershire"][../PawnKindDef[defName="DankPyon_Gloucestershire" and race="DankPyon_Gloucestershire"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="DankPyon_Gloucestershire"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="DankPyon_Gloucestershire"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_DankPyon_Gloucestershire</defName>
+            <label>Gloucestershire pig</label>
+            <description>The Gloucestershire pig belongs to the pig feratype family.</description>
+            <race>DankPyon_Gloucestershire</race>
+            <feratypeFamily>VRE_Suines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Pig</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageLitters</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Angus"][../PawnKindDef[defName="DankPyon_Angus" and race="DankPyon_Angus"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="DankPyon_Angus"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="DankPyon_Angus"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_DankPyon_Angus</defName>
+            <label>Angus cow</label>
+            <description>The Angus cow belongs to the cattle feratype family.</description>
+            <race>DankPyon_Angus</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Ravelder"][../PawnKindDef[defName="DankPyon_Ravelder" and race="DankPyon_Ravelder"]]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/VEF.AnimalGenes.FeratypeDef[race="DankPyon_Ravelder"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs[not(VEF.AnimalGenes.FeratypeDef[race="DankPyon_Ravelder"])]</xpath>
+        <value>
+          <VEF.AnimalGenes.FeratypeDef>
+            <defName>VRELF_DankPyon_Ravelder</defName>
+            <label>Ravelder cow</label>
+            <description>The Ravelder cow belongs to the cattle feratype family.</description>
+            <race>DankPyon_Ravelder</race>
+            <feratypeFamily>VRE_Bovines</feratypeFamily>
+            <iconPath>UI/FeratypeIcons/Feratype_Cow</iconPath>
+            <animalGenes>
+              <li>VRE_AverageVitality</li>
+              <li>VRE_AverageSpeed</li>
+              <li>VRE_AverageSize</li>
+              <li>VRE_AverageCleanliness</li>
+              <li>VRE_AverageWildness</li>
+              <li>VRE_AverageMetabolism</li>
+              <li>VRE_AverageBuild</li>
+              <li>VRE_AverageIntelligence</li>
+              <li>VRE_AverageMilk</li>
+            </animalGenes>
+          </VEF.AnimalGenes.FeratypeDef>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"][../PawnKindDef[(defName="DankPyon_Hampshire" and race="DankPyon_Hampshire") or (defName="DankPyon_Gloucestershire" and race="DankPyon_Gloucestershire") or (defName="DankPyon_Angus" and race="DankPyon_Angus") or (defName="DankPyon_Ravelder" and race="DankPyon_Ravelder")]][not(comps)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"][../PawnKindDef[(defName="DankPyon_Hampshire" and race="DankPyon_Hampshire") or (defName="DankPyon_Gloucestershire" and race="DankPyon_Gloucestershire") or (defName="DankPyon_Angus" and race="DankPyon_Angus") or (defName="DankPyon_Ravelder" and race="DankPyon_Ravelder")]][not(comps)]</xpath>
+      <value>
+        <comps />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"][../PawnKindDef[(defName="DankPyon_Hampshire" and race="DankPyon_Hampshire") or (defName="DankPyon_Gloucestershire" and race="DankPyon_Gloucestershire") or (defName="DankPyon_Angus" and race="DankPyon_Angus") or (defName="DankPyon_Ravelder" and race="DankPyon_Ravelder")]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"][../PawnKindDef[(defName="DankPyon_Hampshire" and race="DankPyon_Hampshire") or (defName="DankPyon_Gloucestershire" and race="DankPyon_Gloucestershire") or (defName="DankPyon_Angus" and race="DankPyon_Angus") or (defName="DankPyon_Ravelder" and race="DankPyon_Ravelder")]]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalGenes.CompProperties_AnimalGenes" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"][not(race)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"][not(race)]</xpath>
+      <value>
+        <race />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"]/race[not(canCrossBreedWith)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"]/race[not(canCrossBreedWith)]</xpath>
+      <value>
+        <canCrossBreedWith />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire" or defName="DankPyon_Angus" or defName="DankPyon_Ravelder"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
+          <crossBreedKindDef>Random</crossBreedKindDef>
+          <weightForMother>0.6</weightForMother>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="DankPyon_DireBoar" or li="DankPyon_NorthernBoar" or li="Pig" or li="VRE_BerkshirePig" or li="VRE_DurocPig" or li="VRE_IberianPig" or li="WildBoar" or li="DankPyon_Gloucestershire")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_Hampshire"]/race/canCrossBreedWith[not(li="DankPyon_DireBoar" or li="DankPyon_NorthernBoar" or li="Pig" or li="VRE_BerkshirePig" or li="VRE_DurocPig" or li="VRE_IberianPig" or li="WildBoar" or li="DankPyon_Gloucestershire")]</xpath>
+      <value>
+        <li>DankPyon_DireBoar</li>
+        <li>DankPyon_NorthernBoar</li>
+        <li>Pig</li>
+        <li>VRE_BerkshirePig</li>
+        <li>VRE_DurocPig</li>
+        <li>VRE_IberianPig</li>
+        <li>WildBoar</li>
+        <li>DankPyon_Gloucestershire</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Gloucestershire"]/race/canCrossBreedWith[not(li="DankPyon_DireBoar" or li="DankPyon_NorthernBoar" or li="Pig" or li="VRE_BerkshirePig" or li="VRE_DurocPig" or li="VRE_IberianPig" or li="WildBoar" or li="DankPyon_Hampshire")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_Gloucestershire"]/race/canCrossBreedWith[not(li="DankPyon_DireBoar" or li="DankPyon_NorthernBoar" or li="Pig" or li="VRE_BerkshirePig" or li="VRE_DurocPig" or li="VRE_IberianPig" or li="WildBoar" or li="DankPyon_Hampshire")]</xpath>
+      <value>
+        <li>DankPyon_DireBoar</li>
+        <li>DankPyon_NorthernBoar</li>
+        <li>Pig</li>
+        <li>VRE_BerkshirePig</li>
+        <li>VRE_DurocPig</li>
+        <li>VRE_IberianPig</li>
+        <li>WildBoar</li>
+        <li>DankPyon_Hampshire</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DA_NorthernDrog"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire"]/race/canCrossBreedWith[not(li="DA_NorthernDrog")]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire"]/race/canCrossBreedWith[not(li="DA_NorthernDrog")]</xpath>
+        <value>
+          <li>DA_NorthernDrog</li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VAEWaste_Wasteboar"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteboar")]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DankPyon_Hampshire" or defName="DankPyon_Gloucestershire"]/race/canCrossBreedWith[not(li="VAEWaste_Wasteboar")]</xpath>
+        <value>
+          <li>VAEWaste_Wasteboar</li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DA_NorthernDrog" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="DankPyon_Hampshire")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DA_NorthernDrog" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="DankPyon_Hampshire")]</xpath>
+      <value>
+        <li>DankPyon_Hampshire</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DA_NorthernDrog" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="DankPyon_Gloucestershire")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DA_NorthernDrog" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"]/race/canCrossBreedWith[not(li="DankPyon_Gloucestershire")]</xpath>
+      <value>
+        <li>DankPyon_Gloucestershire</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Angus"]/race/canCrossBreedWith[not(li="Cow" or li="DankPyon_Ravelder")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_Angus"]/race/canCrossBreedWith[not(li="Cow" or li="DankPyon_Ravelder")]</xpath>
+      <value>
+        <li>Cow</li>
+        <li>DankPyon_Ravelder</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_Ravelder"]/race/canCrossBreedWith[not(li="Cow" or li="DankPyon_Angus")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_Ravelder"]/race/canCrossBreedWith[not(li="Cow" or li="DankPyon_Angus")]</xpath>
+      <value>
+        <li>Cow</li>
+        <li>DankPyon_Angus</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Cow"][not(race)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Cow"][not(race)]</xpath>
+      <value>
+        <race />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Cow"]/race[not(canCrossBreedWith)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Cow"]/race[not(canCrossBreedWith)]</xpath>
+      <value>
+        <canCrossBreedWith />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Cow"]/race/canCrossBreedWith[not(li="DankPyon_Angus")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Cow"]/race/canCrossBreedWith[not(li="DankPyon_Angus")]</xpath>
+      <value>
+        <li>DankPyon_Angus</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Cow"]/race/canCrossBreedWith[not(li="DankPyon_Ravelder")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Cow"]/race/canCrossBreedWith[not(li="DankPyon_Ravelder")]</xpath>
+      <value>
+        <li>DankPyon_Ravelder</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Cow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="Cow"][not(modExtensions/li[@Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension"])]</xpath>
+      <value>
+        <li Class="VEF.AnimalBehaviours.AnimalCrossbreedExtension">
+          <crossBreedKindDef>Random</crossBreedKindDef>
+          <weightForMother>0.6</weightForMother>
+        </li>
+      </value>
+    </match>
+  </Operation>
   <!-- Reciprocal breeding links. Missing optional animal defs are skipped. -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="DA_NorthernDrog" or defName="DankPyon_DireBoar" or defName="DankPyon_NorthernBoar" or defName="Pig" or defName="VAEWaste_Wasteboar" or defName="VRE_BerkshirePig" or defName="VRE_DurocPig" or defName="VRE_IberianPig" or defName="WildBoar"][not(race)]</xpath>
